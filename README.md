@@ -1,24 +1,49 @@
-# BotSaaS - AI Chatbot Platform
+<div align="center">
 
-A multi-tenant AI chatbot platform where users can create custom chatbots trained on their own data.
+# BotSaaS
+### Configurable Multi-Tenant AI Chatbot SaaS Platform
 
-## Features
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-- Multi-user support with plan limits
-- Upload documents (PDF, DOCX, TXT)
-- AI-powered responses using OpenAI
-- Embed chatbots via iframe or JavaScript widget
-- Analytics dashboard
-- Token usage tracking
+</div>
 
-## Installation
+---
 
-1. Create database: `mysql -u root -p < database_schema.sql`
-2. Install dependencies: `pip install -r requirements.txt`
-3. Configure `.env` file
-4. Run: `cd app && python main.py`
+### Overview
 
-## Default Admin
+**BotSaaS** structures conversational AI as a reusable, multi-tenant SaaS platform rather than a single-purpose script, uniting user management, assistant configuration, API routing, and relational SQL persistence.
 
-- Email: admin@example.com
-- Password: admin123
+---
+
+### Architecture
+
+<div align="center">
+  <img src="./assets/architecture.svg" alt="BotSaaS Architecture" width="100%" />
+</div>
+
+---
+
+### Repository Structure
+
+```text
+chatbot-saas/
+├── run.py                # Main application server entrypoint
+├── app/                  # Core web application, routes & chatbot modules
+├── manage_users.py       # User administration & account management CLI
+├── database_schema.sql   # Relational database schema
+├── requirements.txt      # Python dependencies
+└── fix_install.ps1       # Environment setup helper scripts
+```
+
+---
+
+### Quick Start
+
+```bash
+git clone https://github.com/Sayed-jibril/chatbot-saas.git
+cd chatbot-saas
+pip install -r requirements.txt
+python run.py
+```
